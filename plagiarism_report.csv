@@ -1,0 +1,7 @@
+Document 1,Document 2,Similarity Percentage,Detection Status
+fatma.txt,john.txt,4.39,Low Similarity
+fatma.txt,juma.txt,4.39,Low Similarity
+fatma.txt,requirements.txt,0.0,Low Similarity
+john.txt,juma.txt,46.57,Potential Plagiarism
+john.txt,requirements.txt,0.0,Low Similarity
+juma.txt,requirements.txt,0.0,Low Similarity
